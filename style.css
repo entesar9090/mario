@@ -1,0 +1,216 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Bai+Jamjuree:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&display=swap');
+
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+body{
+
+    font-family: "Bai Jamjuree", sans-serif;
+    overflow-x: hidden;
+    
+}
+
+#home{
+    background-color:brown;
+    height: 100vh;
+}
+
+nav img{
+    width: 50px;
+    margin-top: 10px;
+    
+}
+
+ .contain{
+    width: 1200px;
+    
+    margin: 0 7rem;
+    height: 100%;
+
+}
+ul{
+    list-style: none;
+
+}
+a{
+    color:white;
+    
+    font-weight: bold;
+    text-decoration: none;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding :25px 0;
+}
+#home nav ul{
+    display: flex;
+    align-items: center;
+   
+}
+nav ul a{
+    
+    padding: 0 20px;
+}
+#home .row{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+
+    height: 70%;;
+}
+.Mario{
+    width: 220px;
+    animation: animation1 2s ease-out;
+}
+@keyframes animation1{
+    0%{
+        transform: translateX(400px)
+    }
+    100%{
+        transform: translateX(0);
+    }
+} 
+
+    
+.social i{
+    display: block;
+    margin: 30px;
+    animation: animation2 2s ease-in;
+}
+
+@keyframes animation2{
+    0%{
+        transform: translateX(400px);
+    }
+    100%{
+        transform: translateX(0);
+    }
+}
+#home .text h2{
+    color: white;
+    font-size: 50px;
+    font-weight: 900;
+    margin-bottom: 20px;;
+}
+span{
+    font-size: 70px;;
+}
+#home .text p{
+
+    font-weight: 600;
+    margin-bottom: 40px;
+    width: 60%;
+    color: white;
+    line-height: 1.4;   
+}
+.btn{
+    padding: 10px 30px;
+    background-color:white;
+    color: brown;
+    border: 2px solid red;
+    border-radius: 20px;;
+    transition: all 0.1s ;
+    
+}
+.btn:hover{
+    background-color:transparent;
+    color: snow;
+}
+.m{
+    display: flex;
+    width: 130px;
+    margin: auto;
+    animation: ani2 2s ease-in;
+}
+@keyframes ani2{
+    0%{
+        transform: translateY(200px);
+    }
+    100%{
+        transform: translateY(0);
+    }
+} 
+    
+
+@media (max-width:900px) {
+    #home .contain {
+        margin: 0 -1rem;
+        width: 100%;
+        
+    }
+    .logo{
+        margin: 0 100px;;
+        
+    }
+    nav
+   ul a{
+        padding:0 17px;
+        font-size: small;
+    
+        
+    
+        
+    }
+    nav ul{
+        margin-right: 120px;
+        
+        
+    }
+    #home .row{
+        flex-direction: column;
+        font-size: small;
+        width: 100%;
+        text-align: center;
+         
+    }
+    #home .contain
+    .row .text  p{
+        
+    width: 100%;
+        
+
+    }
+    .Mario,.social,.m{
+        width: 150px;
+        margin-top: 20px;
+        justify-content: center;
+    }
+    .social {
+        display:inline-flex
+    
+    }
+    .gg{
+        width: 200px;;
+    }
+
+    
+}
+/*mobile*/
+@media (max-width:600px) {
+   nav {
+    display: block;
+   }
+    .logo{
+        display: block;
+        margin:0  auto 10px;
+    }
+    nav ul{
+        display: flex;
+        width: 100%;
+        justify-content: center;
+    
+    }
+    nav ul a{
+      font-size: 12px;
+    }
+    .gg{
+        width: 100px;;
+    }
+}
+
